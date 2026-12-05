@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+backend/dist/
+backend/node_modules/
+
+frontend/dist/
+frontend/node_modules
+/
+lucky/build/
+lucky/app/build/
+lucky/.gradle/
+lucky/local.properties
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Data directories
+backend/data/
+backend/drizzle/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
